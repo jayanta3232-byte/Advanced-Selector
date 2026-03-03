@@ -1,0 +1,44 @@
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: azure;
+}
+h1{
+    color: burlywood;
+}
+a{
+    color: blanchedalmond;
+    text-decoration: underline;
+}
+a:hover{
+    color: cyan;
+}
+ul>li{
+    font-weight: bolder;
+}
+h1+p{
+   background-color: darkgrey;
+}
+ul li:hover{
+    color:darkorange ;
+}
+
+ul li :nth-child(3){
+    background-color: blue;
+
+}
+p:not(:first-of-type){
+    text-decoration: underline;
+}
+ul li ::before{
+    content: icon;
+}
+ul li ::after{
+    content: icon;
+}
+p::first-letter{
+    color: rgb(164, 250, 4);
+    font-size: 300%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+}
